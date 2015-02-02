@@ -1,5 +1,3 @@
-# Home
-
 Grad Drawing and Analysis Library - Grad is an open source library which provides implementations of various graph analysis and drawing algorithms, such as:
 - Auslander - Parter planarity testing
 - Fraysseix - Mendez planarity testing
